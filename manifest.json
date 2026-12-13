@@ -1,0 +1,16 @@
+{
+  "short_name": "Asistencias",
+  "name": "Control de Asistencias",
+  "icons": [
+    {
+      "src": "images/icono.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#007AFF"
+}

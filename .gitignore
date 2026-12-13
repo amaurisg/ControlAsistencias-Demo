@@ -1,0 +1,9 @@
+*.user
+bin/
+obj/
+.vs/
+.env
+.env.*
+*.sqlite
+*.db
+*.zip
